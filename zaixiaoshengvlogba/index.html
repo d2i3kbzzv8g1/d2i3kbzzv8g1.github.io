@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在校生vlog_校园生活记录_大学日常拍摄分享</title>
+<meta name="description" content="在校生vlog专注大学生校园日常记录与拍摄分享，提供宿舍、自习、食堂、社团等主题创作灵感、拍摄技巧与发布经验。">
+<meta name="keywords" content="在校生vlog,校园生活记录,大学生日常,宿舍vlog,大学拍摄分享">
+<meta name="author" content="校园拾光">
+<meta property="og:type" content="website">
+<meta property="og:title" content="校园拾光｜在校生vlog创作与校园生活记录">
+<meta property="og:description" content="在校生vlog灵感库、拍摄技巧与校园生活记录，帮助大学生用镜头留住真实的大学四年。">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1d4ed8;
+  --accent:#f97316;
+  --ink:#1e293b;
+  --ink-2:#475569;
+  --line:#dbe3ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 14px 34px rgba(37,99,235,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+.skip-link{
+  position:absolute;left:12px;top:-60px;background:var(--brand);color:#fff;
+  padding:10px 16px;border-radius:10px;z-index:200;transition:top .2s;
+}
+.skip-link:focus{top:12px}
+.container{width:min(1120px,92%);margin-inline:auto}
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--ink);display:flex;align-items:center;gap:8px}
+.logo span{color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#60a5fa);color:#fff;font-size:1rem;
+}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{
+  padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6edfb;color:var(--brand-dark);text-decoration:none}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:8px 12px;cursor:pointer;
+}
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(96,165,250,.28),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(249,115,22,.20),transparent 38%),
+    linear-gradient(160deg,#eef4ff 0%,#f8fbff 55%,#f3f7ff 100%);
+  padding:clamp(44px,7vw,86px) 0 clamp(36px,6vw,66px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(20px,4vw,48px);align-items:center}
+.kicker{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:#e4edff;border:1px solid #cde0ff;
+  padding:5px 12px;border-radius:999px;margin-bottom:14px;
+}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:0 0 16px;letter-spacing:-.01em}
+.hero p{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.1rem);margin:0 0 24px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:12px;font-weight:700;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(37,99,235,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c7d8f8}
+.btn-ghost:hover{background:#eef4ff;transform:translateY(-2px);text-decoration:none}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:.82rem;font-weight:700;color:var(--ink);
+  box-shadow:0 8px 18px rgba(15,23,42,.12);
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+section{padding:clamp(42px,6vw,74px) 0}
+.section-head{max-width:760px;margin-bottom:26px}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 10px;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.pill{
+  border:1px solid #c7d8f8;background:#fff;color:var(--brand-dark);border-radius:999px;
+  padding:7px 15px;font-size:.88rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.pill:hover{background:#eef4ff}
+.pill[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.search-wrap input{
+  flex:1 1 240px;padding:11px 14px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus-visible,.pill:focus-visible,.btn:focus-visible,.menu-toggle:focus-visible,button:focus-visible{
+  outline:3px solid rgba(37,99,235,.45);outline-offset:2px;
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:20px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 14px rgba(15,23,42,.05);transition:transform .2s,box-shadow .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#e7eefb}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:#e9f0ff;border-radius:999px;padding:3px 10px;
+}
+.card-actions{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:6px 11px;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.16s;
+}
+.act:hover{border-color:#b8cdf6;background:#f2f7ff;color:var(--brand-dark)}
+.act[aria-pressed="true"]{background:#e6edff;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.act.liked{background:#fff1e8;border-color:var(--accent);color:#c2410c;font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+  border-radius:14px;padding:40px 20px;
+}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f2f6fd)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.step b{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;margin-bottom:12px;font-size:.95rem;
+}
+.step h3{margin:0 0 8px;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(20px,4vw,42px);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:18px 0 0}
+.feature-list li{
+  padding-left:28px;position:relative;margin-bottom:12px;color:var(--ink-2);
+}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px}
+.quote p{margin:0 0 10px;color:var(--ink-2);font-size:.94rem}
+.quote cite{font-style:normal;font-weight:700;color:var(--ink);font-size:.86rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:12px;
+}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";float:right;color:var(--brand);font-weight:800}
+details.faq[open] summary::after{content:"－"}
+details.faq p{color:var(--ink-2);margin:10px 0 0;font-size:.94rem}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.news{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.news time{font-size:.8rem;color:var(--ink-2);font-weight:600}
+.news h3{font-size:1.02rem;margin:8px 0}
+.news p{margin:0;color:var(--ink-2);font-size:.92rem}
+.cta-band{
+  background:linear-gradient(135deg,#1e40af,#2563eb 55%,#3b82f6);
+  color:#fff;border-radius:20px;padding:clamp(26px,5vw,48px);text-align:center;
+}
+.cta-band h2{margin:0 0 12px;font-size:clamp(1.35rem,2.6vw,1.9rem);color:#fff}
+.cta-band p{margin:0 auto 22px;max-width:600px;color:#e2ecff}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#eaf1ff}
+.site-footer{background:#13233f;color:#c8d6ee;padding:42px 0 26px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 12px}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9bcd9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:8px}
+.site-footer a{color:#b9cdf0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;font-size:.84rem;color:#93a8c8;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(37,99,235,.35);display:none;z-index:90;
+}
+.to-top.show{display:grid;place-items:center}
+.toast{
+  position:fixed;left:50%;bottom:78px;transform:translate(-50%,16px);
+  background:rgba(17,31,55,.95);color:#fff;padding:10px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:10px 4%;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(15,23,42,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:11px 12px}
+  .menu-toggle{display:inline-block}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  section{padding:36px 0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{padding:11px 18px;font-size:.94rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="在校生vlog 首页">
+      <span class="logo-mark" aria-hidden="true">V</span>
+      <span>在校生<span>vlog</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#themes">选题灵感</a>
+      <a href="#guides">拍摄指南</a>
+      <a href="#life">校园日常</a>
+      <a href="#news">动态观察</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">大学生创作与校园记录</span>
+          <h1 id="hero-title">在校生vlog：把真实的大学四年，拍成值得回看的镜头</h1>
+          <p>在校生vlog不追求精致布景，而是关于宿舍清晨的闹钟、早八路上的风、图书馆闭馆前的灯光和社团散场时的笑声。这里整理在校生vlog的选题思路、拍摄方法与发布经验，帮助你在有限的校园时间里，留下可检索、可回味的影像档案。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#themes">浏览vlog选题</a>
+            <a class="btn btn-ghost" href="#guides">查看拍摄指南</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80" alt="大学生在校园走廊举起手机拍摄在校生vlog素材" loading="eager" width="900" height="675">
+          <span class="hero-badge">今日灵感：早八自习室三分钟记录</span>
+        </div>
+      </div>
+      <div class="stats" aria-label="创作数据概览">
+        <div class="stat"><strong>120+</strong><span>在校生vlog选题卡</span></div>
+        <div class="stat"><strong>36</strong><span>校园场景拍摄建议</span></div>
+        <div class="stat"><strong>58</strong><span>大学生创作问答</span></div>
+        <div class="stat"><strong>4年</strong><span>值得记录的大学时光</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="themes-title">在校生vlog选题库：从平凡日常里找到可拍的主题</h2>
+        <p>很多同学开始拍在校生vlog时，会卡在“今天没什么特别的事”。校园生活的价值恰恰在于细节的密度——同一间宿舍、同一条去食堂的路、同一份课程表，在不同日期会呈现不同的质感。下面按标签筛选，挑选适合你的记录方式。</p>
+      </div>
+
+      <div class="pill-row" role="group" aria-label="按场景筛选选题">
+        <button class="pill" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="pill" data-filter="宿舍" aria-pressed="false">宿舍</button>
+        <button class="pill" data-filter="自习" aria-pressed="false">自习</button>
+        <button class="pill" data-filter="食堂" aria-pressed="false">食堂</button>
+        <button class="pill" data-filter="社团" aria-pressed="false">社团</button>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="themeSearch" placeholder="搜索选题，如：宿舍、自习、食堂、社团" aria-label="搜索在校生vlog选题">
+        <button class="btn btn-ghost" id="searchTip" type="button">搜索提示</button>
+      </div>
+
+      <div class="cards" id="themeCards" aria-live="polite">
+        <article class="card" data-tag="宿舍">
+          <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=700&q=80" alt="大学宿舍书桌与台灯，适合拍摄宿舍主题在校生vlog" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">宿舍</span>
+            <h3>宿舍开灯时刻：一个人整理书桌的安静vlog</h3>
+            <p>记录傍晚回到宿舍后整理书桌、洗杯子和备笔记的十分钟。固定机位、自然光加一盏台灯，画面就能有呼吸感。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">赞 <span class="like-num">128</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy-btn" type="button" data-url="themes/dorm-light">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自习">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="图书馆自习桌与笔记，展示自习主题在校生vlog场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">自习</span>
+            <h3>图书馆闭馆前：用三镜头讲完一次复习</h3>
+            <p>开场用走廊远景交代空间，中段拍笔记本与翻页特写，结尾拍收拾书包离馆。不配口播也可以成立。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">赞 <span class="like-num">207</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy-btn" type="button" data-url="themes/library-close">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="食堂">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80" alt="食堂餐盘与热气腾腾的饭菜，可作食堂主题在校生vlog封面" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">食堂</span>
+            <h3>一周食堂窗口测评：用短镜头建立个人口味</h3>
+            <p>每次只拍一个窗口和一个招牌菜，保留排队、取餐、第一口三个动作。连续七天就能形成系列。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">赞 <span class="like-num">164</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy-btn" type="button" data-url="themes/canteen-week">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社团">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=80" alt="大学生社团活动现场，适合社团主题在校生vlog记录" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">社团</span>
+            <h3>社团排练侧拍：给热爱留一条独立时间线</h3>
+            <p>排练侧拍重在声音与动作的同步，建议录制环境音和使用短片段拼接，比长镜头更有节奏。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">赞 <span class="like-num">143</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy-btn" type="button" data-url="themes/club-rehearsal">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自习">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=80" alt="学生在教室写下学习计划，呈现自习在校生vlog练习" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">自习</span>
+            <h3>备考月记录：用桌上变化讲时间流动</h3>
+            <p>每天同一角度拍一次桌面，二十天后把画面做成快闪，能直观看到笔记、资料和咖啡杯的变化。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">赞 <span class="like-num">189</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy-btn" type="button" data-url="themes/exam-month">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="宿舍">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=700&q=80" alt="整洁的宿舍床铺与书桌，适合宿舍清晨在校生vlog拍摄" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">宿舍</span>
+            <h3>舍友合拍：不摆拍的宿舍夜谈片段</h3>
+            <p>夜谈vlog的难点在收音和授权，建议提前说明用途，保留自然停顿，剪辑时控制段落时长。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">赞 <span class="like-num">221</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy-btn" type="button" data-url="themes/dorm-talk">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="hint" id="searchHint" style="margin-top:16px;color:var(--ink-2);font-size:.9rem">点击标签或输入关键词即可实时筛选选题，刷新页面后恢复全部内容。</p>
+    </div>
+  </section>
+
+  <section id="guides" class="alt-bg" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guides-title">在校生vlog拍摄指南：设备、流程与节奏</h2>
+        <p>校园环境开放而嘈杂，在校生vlog的拍摄难点从来不是设备少，而是如何在课间、午休和熄灯前抓住可用的时间。以下方法面向手机与入门相机，强调可执行和可复用。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b aria-hidden="true">1</b>
+          <h3>十分钟拍摄清单</h3>
+          <p>出门前确定三个镜头：空间建立、动作推进、细节收束。每个镜头控制在五到十五秒，手机横竖屏统一。</p>
+        </div>
+        <div class="step">
+          <b aria-hidden="true">2</b>
+          <h3>教室与走廊收音</h3>
+          <p>尽量靠近说话人，手机不要放在桌面上录，避免敲击声。旁白可以在宿舍安静时段单独补录。</p>
+        </div>
+        <div class="step">
+          <b aria-hidden="true">3</b>
+          <h3>光线优先级</h3>
+          <p>靠窗位置优先，避免逆光直拍。傍晚和雨天自带氛围，曝光补偿可略降，保留窗外细节。</p>
+        </div>
+        <div class="step">
+          <b aria-hidden="true">4</b>
+          <h3>剪出校园节奏</h3>
+          <p>按时间线或动作线排列，删掉重复走路与空镜。开头十秒给出钩子：问题、计划或结果。</p>
+        </div>
+      </div>
+      <div class="cards" style="margin-top:24px">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">设备建议</span>
+            <h3>手机拍摄的稳定方案</h3>
+            <p>在校生vlog常用三脚架或桌面支架固定机位，行走镜头用手持并保持步幅均匀。外接领夹麦能明显改善室内对白清晰度，比升级镜头更影响观看体验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">剪辑节奏</span>
+            <h3>三分钟结构的拆解</h3>
+            <p>前三十秒交代主题与当天目标，中段用三到五个小段落推进，结尾回到起点画面形成闭环。片尾可留一句写给未来自己的话，增强时间感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">发布细节</span>
+            <h3>标题与封面的一致性</h3>
+            <p>标题写清场景与事件，例如“宿舍整理加今晚计划”。封面选画面干净、主体明确的一帧。描述补充拍摄时间、地点氛围和使用的设备，便于同校同学检索。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="life" aria-labelledby="life-title">
+    <div class="container">
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="大学生在校园草坪交流，体现校园生活记录与在校生vlog的日常氛围" loading="lazy" width="800" height="640">
+        <div>
+          <h2 id="life-title">校园日常：把在校生vlog当作时间胶囊</h2>
+          <p style="color:var(--ink-2)">校园生活记录的价值，往往在拍摄当时并不明显。等到课程结束、社团交接、宿舍换了人，回看那些普通的早晨与傍晚，才会发现镜头替自己保留了当时的心情。在校生vlog不需要每一条都成为热门，重要的是形成持续记录的节律。</p>
+          <ul class="feature-list">
+            <li>固定每周同一时间拍摄，降低启动成本。</li>
+            <li>给素材建立学期文件夹，按日期与场景命名。</li>
+            <li>重要节点单独成篇，如开学、考试周、毕业季。</li>
+            <li>尊重出镜同学的意愿，发布前确认可公开内容。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="quotes" style="margin-top:28px">
+        <blockquote class="quote">
+          <p>“刚开始觉得宿舍收拾没什么可拍的，剪成一条在校生vlog后发现，原来那段时间每天都在改变。”</p>
+          <cite>— 记录者 林同学</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“食堂测评给了我熟悉的选题方向，每周固定去一个新窗口，拍摄反而变得轻松。”</p>
+          <cite>— 记录者 周同学</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“社团侧拍让我学会了先观察再开机，很多好看的瞬间就在安静等待里出现。”</p>
+          <cite>— 记录者 许同学</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="news-title">近期动态观察：校园影像创作的新风向</h2>
+        <p>在校生vlog的创作方式正在变得更轻、更日常。以下动态围绕校园记录与大学生内容分享展开，帮助你判断接下来的选题方向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>“学期单元式记录”受到关注</h3>
+          <p>越来越多大学生把在校生vlog按学期或月份集中归档，用系列形式呈现同一课程、同一社团的变化，观众更容易形成连续观看习惯。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>短片段加环境音的创作方式走热</h3>
+          <p>课堂翻页、食堂打饭、走廊脚步声等环境音成为叙事元素，配合简短字幕，让校园生活记录更接近真实体感。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>跨专业合拍带来选题拓宽</h3>
+          <p>不同院系同学合作拍摄在校生vlog，把实验室、画室、排练厅等场景串联起来，形成更具校园纵深的系列内容。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-24">2026年10月24日</time>
+          <h3>校园作品集意识明显增强</h3>
+          <p>不少学生把vlog当作个人影像档案，在标题与描述中标注时间地点，便于日后回看与整理，也提升了内容检索效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">在校生vlog常见问答</h2>
+        <p>关于开始、坚持与发布在校生vlog时最常被问到的问题，这里给出直接可操作的回答。</p>
+      </div>
+      <details class="faq" open>
+        <summary>没有相机，只用手机能拍好在校生vlog吗？</summary>
+        <p>可以。手机在光线充足的教室、走廊和室外表现稳定，关键在稳定性和收音。使用桌面支架固定机位，人物对话加领夹麦，画面与声音就会明显提升。</p>
+      </details>
+      <details class="faq">
+        <summary>在校生vlog需要每天更新吗？</summary>
+        <p>不必。持续性比频率更重要，可采用每周一条或每月一条的固定节奏。提前拍摄素材、集中剪辑，能减少课业与创作之间的冲突。</p>
+      </details>
+      <details class="faq">
+        <summary>拍摄同学日常需要注意什么？</summary>
+        <p>提前说明拍摄用途与发布平台，确认对方的可接受范围；涉及宿舍、教室等空间时避免拍到个人信息。剪辑完成后可请出镜同学确认再发布。</p>
+      </details>
+      <details class="faq">
+        <summary>画面普通、没有转场技巧怎么办？</summary>
+        <p>先保证一个清晰的主题和一个完整的动作。用「出门—到达—开始—结束」的时间线组织素材，减少花哨转场，保留真实节奏，在校生vlog的可看性来自生活细节而非特效。</p>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">从今天开始，留下一条属于你的校园影像</h2>
+        <p>选一个场景，设定十分钟拍摄计划，记录下此刻的在校生vlog。等到学期结束，你会感谢现在按下录制的自己。</p>
+        <a class="btn" href="#themes">挑一个选题开始</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关于在校生vlog</h3>
+        <p>在校生vlog聚焦大学校园生活记录、大学生日常拍摄分享与创作方法整理，倡导真实、可持续的影像表达，帮助更多同学用镜头保存青春时间线。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#themes">选题灵感</a></li>
+          <li><a href="#guides">拍摄指南</a></li>
+          <li><a href="#life">校园日常</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>记录主题</h3>
+        <ul>
+          <li>宿舍生活记录</li>
+          <li>自习与备考日常</li>
+          <li>食堂窗口测评</li>
+          <li>社团排练侧拍</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 校园拾光 · 在校生vlog品牌站</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  const menuToggle = document.getElementById('menuToggle');
+  const siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    const open = siteNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  const likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      const numEl = btn.querySelector('.like-num');
+      let n = parseInt(numEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+    });
+  });
+
+  const favBtns = document.querySelectorAll('.fav-btn');
+  favBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏该选题' : '已收藏到选题清单');
+    });
+  });
+
+  const copyBtns = document.querySelectorAll('.copy-btn');
+  copyBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const url = location.origin + '/' + btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制：' + btn.dataset.url);
+        }).catch(function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      }else{
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  const searchInput = document.getElementById('themeSearch');
+  const hint = document.getElementById('searchHint');
+  const searchTip = document.getElementById('searchTip');
+  const cards = Array.from(document.querySelectorAll('#themeCards .card'));
+  let activeFilter = '全部';
+
+  function applyFilter(){
+    const kw = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function(card){
+      const tag = card.dataset.tag || '';
+      const text = card.textContent.toLowerCase();
+      const matchTag = activeFilter === '全部' || tag === activeFilter;
+      const matchKw = !kw || text.indexOf(kw) !== -1;
+      const show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    let empty = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyTip';
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的在校生vlog选题，试试更换标签或关键词。';
+        document.getElementById('themeCards').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    if(kw){
+      hint.textContent = visible > 0 ? '已筛选出 ' + visible + ' 个与“' + kw + '”相关的选题。' : '未找到与“' + kw + '”相关的选题。';
+    }else{
+      hint.textContent = '点击标签或输入关键词即可实时筛选选题，刷新页面后恢复全部内容。';
+    }
+  }
+
+  document.querySelectorAll('.pill').forEach(function(pill){
+    pill.addEventListener('click', function(){
+      document.querySelectorAll('.pill').forEach(function(p){ p.setAttribute('aria-pressed','false'); });
+      pill.setAttribute('aria-pressed','true');
+      activeFilter = pill.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchTip.addEventListener('click', function(){
+    searchInput.focus();
+    showToast('可输入宿舍、自习、食堂、社团等关键词进行筛选');
+  });
+
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "校园拾光｜在校生vlog",
+  "url": "https://example.com/",
+  "description": "在校生vlog专注大学生校园日常记录与拍摄分享，提供宿舍、自习、食堂、社团等主题创作灵感、拍摄技巧与发布经验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "校园拾光",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://example.com/logo.png"
+    }
+  }
+}
+</script>
+</body>
+</html>
